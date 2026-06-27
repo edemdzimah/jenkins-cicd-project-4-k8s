@@ -26,7 +26,7 @@ public class App {
 
         server.createContext("/", exchange ->
                 respond(exchange, 200,
-                        "{\"message\":\"Kubernetes rolling update works!\",\"status\":\"ok\"}"));
+                        "{\"message\":\"Edem's app on Kubernetes — deployed automatically!\",\"status\":\"ok\"}"));
 
         server.createContext("/health", exchange ->
                 respond(exchange, 200, "{\"status\":\"healthy\"}"));
